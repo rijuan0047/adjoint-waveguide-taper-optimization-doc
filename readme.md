@@ -1,0 +1,1 @@
+as we can see from the charts, as beta is increased, the efficiency deceases abruptly

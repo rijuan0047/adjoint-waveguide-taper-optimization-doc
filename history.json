@@ -1,0 +1,722 @@
+[
+  {
+    "iteration": 1,
+    "beta": 4.0,
+    "fitness": 0.15213605121884752,
+    "binarity": 0.0
+  },
+  {
+    "iteration": 2,
+    "beta": 4.0,
+    "fitness": 0.24425895277660162,
+    "binarity": 0.0
+  },
+  {
+    "iteration": 3,
+    "beta": 4.0,
+    "fitness": 0.25816966133848834,
+    "binarity": 0.0
+  },
+  {
+    "iteration": 4,
+    "beta": 4.0,
+    "fitness": 0.8519657820883291,
+    "binarity": 0.0
+  },
+  {
+    "iteration": 5,
+    "beta": 4.0,
+    "fitness": 0.04078727814862801,
+    "binarity": 0.0
+  },
+  {
+    "iteration": 6,
+    "beta": 4.0,
+    "fitness": 0.04676599736143464,
+    "binarity": 0.0
+  },
+  {
+    "iteration": 7,
+    "beta": 4.0,
+    "fitness": 0.37609568327604326,
+    "binarity": 0.0
+  },
+  {
+    "iteration": 8,
+    "beta": 4.0,
+    "fitness": 0.3373819684449221,
+    "binarity": 0.0
+  },
+  {
+    "iteration": 9,
+    "beta": 4.0,
+    "fitness": 0.7519754488625596,
+    "binarity": 0.0
+  },
+  {
+    "iteration": 10,
+    "beta": 4.0,
+    "fitness": 0.8532624143809915,
+    "binarity": 0.0
+  },
+  {
+    "iteration": 11,
+    "beta": 4.0,
+    "fitness": 0.8541933176498341,
+    "binarity": 0.0
+  },
+  {
+    "iteration": 12,
+    "beta": 4.0,
+    "fitness": 0.8548594040159868,
+    "binarity": 0.0
+  },
+  {
+    "iteration": 13,
+    "beta": 8.0,
+    "fitness": 0.7105228507676309,
+    "binarity": 0.0
+  },
+  {
+    "iteration": 14,
+    "beta": 8.0,
+    "fitness": 0.9274941708207064,
+    "binarity": 0.0
+  },
+  {
+    "iteration": 15,
+    "beta": 8.0,
+    "fitness": 0.28135047351435993,
+    "binarity": 0.0
+  },
+  {
+    "iteration": 16,
+    "beta": 8.0,
+    "fitness": 0.2686368579623562,
+    "binarity": 0.0
+  },
+  {
+    "iteration": 17,
+    "beta": 8.0,
+    "fitness": 0.3463477159218783,
+    "binarity": 0.0
+  },
+  {
+    "iteration": 18,
+    "beta": 8.0,
+    "fitness": 0.3490816972008358,
+    "binarity": 0.0
+  },
+  {
+    "iteration": 19,
+    "beta": 8.0,
+    "fitness": 0.9286526225119501,
+    "binarity": 0.0
+  },
+  {
+    "iteration": 20,
+    "beta": 8.0,
+    "fitness": 0.9472170132072636,
+    "binarity": 0.0
+  },
+  {
+    "iteration": 21,
+    "beta": 8.0,
+    "fitness": 0.3512858439591167,
+    "binarity": 0.0
+  },
+  {
+    "iteration": 22,
+    "beta": 8.0,
+    "fitness": 0.9484722290120124,
+    "binarity": 0.0
+  },
+  {
+    "iteration": 23,
+    "beta": 8.0,
+    "fitness": 0.9493843095444816,
+    "binarity": 0.0
+  },
+  {
+    "iteration": 24,
+    "beta": 8.0,
+    "fitness": 0.9500449064904745,
+    "binarity": 0.0
+  },
+  {
+    "iteration": 25,
+    "beta": 16.0,
+    "fitness": 0.4283276575089062,
+    "binarity": 0.0
+  },
+  {
+    "iteration": 26,
+    "beta": 16.0,
+    "fitness": 0.026798126565307376,
+    "binarity": 0.0
+  },
+  {
+    "iteration": 27,
+    "beta": 16.0,
+    "fitness": 0.6432411543131126,
+    "binarity": 0.0
+  },
+  {
+    "iteration": 28,
+    "beta": 16.0,
+    "fitness": 0.5751336117413703,
+    "binarity": 0.0
+  },
+  {
+    "iteration": 29,
+    "beta": 16.0,
+    "fitness": 0.4032356916356922,
+    "binarity": 0.0
+  },
+  {
+    "iteration": 30,
+    "beta": 16.0,
+    "fitness": 0.6881155489571227,
+    "binarity": 0.0
+  },
+  {
+    "iteration": 31,
+    "beta": 16.0,
+    "fitness": 0.32181929740666415,
+    "binarity": 0.0
+  },
+  {
+    "iteration": 32,
+    "beta": 16.0,
+    "fitness": 0.41782840352805567,
+    "binarity": 0.0
+  },
+  {
+    "iteration": 33,
+    "beta": 16.0,
+    "fitness": 0.3209651717880585,
+    "binarity": 0.0
+  },
+  {
+    "iteration": 34,
+    "beta": 16.0,
+    "fitness": 0.6912292589137189,
+    "binarity": 0.0
+  },
+  {
+    "iteration": 35,
+    "beta": 16.0,
+    "fitness": 0.6937945089952897,
+    "binarity": 0.0
+  },
+  {
+    "iteration": 36,
+    "beta": 16.0,
+    "fitness": 0.695977562703149,
+    "binarity": 0.0
+  },
+  {
+    "iteration": 37,
+    "beta": 32.0,
+    "fitness": 0.08957929706784823,
+    "binarity": 0.0
+  },
+  {
+    "iteration": 38,
+    "beta": 32.0,
+    "fitness": 0.032232912570584804,
+    "binarity": 0.0
+  },
+  {
+    "iteration": 39,
+    "beta": 32.0,
+    "fitness": 0.1708726905821417,
+    "binarity": 0.0
+  },
+  {
+    "iteration": 40,
+    "beta": 32.0,
+    "fitness": 0.017665391369807628,
+    "binarity": 0.0
+  },
+  {
+    "iteration": 41,
+    "beta": 32.0,
+    "fitness": 0.4196484008531801,
+    "binarity": 0.0
+  },
+  {
+    "iteration": 42,
+    "beta": 32.0,
+    "fitness": 0.4149551918385649,
+    "binarity": 0.0
+  },
+  {
+    "iteration": 43,
+    "beta": 32.0,
+    "fitness": 0.33492742958280286,
+    "binarity": 0.0
+  },
+  {
+    "iteration": 44,
+    "beta": 32.0,
+    "fitness": 0.9005461969220123,
+    "binarity": 0.0
+  },
+  {
+    "iteration": 45,
+    "beta": 32.0,
+    "fitness": 0.3122454708696764,
+    "binarity": 0.0
+  },
+  {
+    "iteration": 46,
+    "beta": 32.0,
+    "fitness": 0.6450435168828044,
+    "binarity": 0.0
+  },
+  {
+    "iteration": 47,
+    "beta": 32.0,
+    "fitness": 0.9157693426484191,
+    "binarity": 0.0
+  },
+  {
+    "iteration": 48,
+    "beta": 32.0,
+    "fitness": 0.8491153200396838,
+    "binarity": 0.0
+  },
+  {
+    "iteration": 49,
+    "beta": 64.0,
+    "fitness": 0.4177714251553714,
+    "binarity": 0.000372203818811181
+  },
+  {
+    "iteration": 50,
+    "beta": 64.0,
+    "fitness": 0.0006253483698412561,
+    "binarity": 0.0893413233086438
+  },
+  {
+    "iteration": 51,
+    "beta": 64.0,
+    "fitness": 0.0035835345678525083,
+    "binarity": 0.01667473108274091
+  },
+  {
+    "iteration": 52,
+    "beta": 64.0,
+    "fitness": 0.026764417541319287,
+    "binarity": 0.0006079329040582623
+  },
+  {
+    "iteration": 53,
+    "beta": 64.0,
+    "fitness": 0.0006627424543806591,
+    "binarity": 0.00032257664296969017
+  },
+  {
+    "iteration": 54,
+    "beta": 64.0,
+    "fitness": 0.14095475788336634,
+    "binarity": 0.0003101698490093175
+  },
+  {
+    "iteration": 55,
+    "beta": 64.0,
+    "fitness": 0.29136532877071264,
+    "binarity": 0.0003473902308904356
+  },
+  {
+    "iteration": 56,
+    "beta": 64.0,
+    "fitness": 0.24571910177842055,
+    "binarity": 0.000372203818811181
+  },
+  {
+    "iteration": 57,
+    "beta": 64.0,
+    "fitness": 0.45369736870060057,
+    "binarity": 0.000372203818811181
+  },
+  {
+    "iteration": 58,
+    "beta": 64.0,
+    "fitness": 0.2947882375355967,
+    "binarity": 0.0003473902308904356
+  },
+  {
+    "iteration": 59,
+    "beta": 64.0,
+    "fitness": 0.24515926028427384,
+    "binarity": 0.0003473902308904356
+  },
+  {
+    "iteration": 60,
+    "beta": 64.0,
+    "fitness": 0.20287121463167843,
+    "binarity": 0.000372203818811181
+  },
+  {
+    "iteration": 61,
+    "beta": 128.0,
+    "fitness": 0.1123558989939981,
+    "binarity": 0.0656195332564112
+  },
+  {
+    "iteration": 62,
+    "beta": 128.0,
+    "fitness": 0.029552268837527634,
+    "binarity": 0.21077902259277181
+  },
+  {
+    "iteration": 63,
+    "beta": 128.0,
+    "fitness": 0.04793345804041634,
+    "binarity": 0.11668589719730524
+  },
+  {
+    "iteration": 64,
+    "beta": 128.0,
+    "fitness": 0.004372042831109987,
+    "binarity": 0.07384523765213831
+  },
+  {
+    "iteration": 65,
+    "beta": 128.0,
+    "fitness": 0.1016907861938854,
+    "binarity": 0.06527214302552078
+  },
+  {
+    "iteration": 66,
+    "beta": 128.0,
+    "fitness": 0.16024108518371463,
+    "binarity": 0.06527214302552077
+  },
+  {
+    "iteration": 67,
+    "beta": 128.0,
+    "fitness": 0.08237879860380536,
+    "binarity": 0.06556990608056971
+  },
+  {
+    "iteration": 68,
+    "beta": 128.0,
+    "fitness": 0.33480908880154664,
+    "binarity": 0.06542102455304524
+  },
+  {
+    "iteration": 69,
+    "beta": 128.0,
+    "fitness": 0.797521557067604,
+    "binarity": 0.06543343134700562
+  },
+  {
+    "iteration": 70,
+    "beta": 128.0,
+    "fitness": 0.2206419381758106,
+    "binarity": 0.06602895745710351
+  },
+  {
+    "iteration": 71,
+    "beta": 128.0,
+    "fitness": 0.08834490905995157,
+    "binarity": 0.06570638081413382
+  },
+  {
+    "iteration": 72,
+    "beta": 128.0,
+    "fitness": 0.21774995925990856,
+    "binarity": 0.06545824493492637
+  },
+  {
+    "iteration": 73,
+    "beta": 256.0,
+    "fitness": 0.01602820407365017,
+    "binarity": 0.2679619359561296
+  },
+  {
+    "iteration": 74,
+    "beta": 256.0,
+    "fitness": 6.482373197347394e-05,
+    "binarity": 0.4842123546854257
+  },
+  {
+    "iteration": 75,
+    "beta": 256.0,
+    "fitness": 0.004530407231125275,
+    "binarity": 0.3911241796007494
+  },
+  {
+    "iteration": 76,
+    "beta": 256.0,
+    "fitness": 0.0836852032006526,
+    "binarity": 0.3278123100209675
+  },
+  {
+    "iteration": 77,
+    "beta": 256.0,
+    "fitness": 0.006692163033553845,
+    "binarity": 0.3557772236076476
+  },
+  {
+    "iteration": 78,
+    "beta": 256.0,
+    "fitness": 0.020427165918603645,
+    "binarity": 0.33328370615749187
+  },
+  {
+    "iteration": 79,
+    "beta": 256.0,
+    "fitness": 0.0314921177199379,
+    "binarity": 0.32890410788948027
+  },
+  {
+    "iteration": 80,
+    "beta": 256.0,
+    "fitness": 0.16408900300228105,
+    "binarity": 0.3281472934578975
+  },
+  {
+    "iteration": 81,
+    "beta": 256.0,
+    "fitness": 0.15373988373244052,
+    "binarity": 0.3291398369747274
+  },
+  {
+    "iteration": 82,
+    "beta": 256.0,
+    "fitness": 0.495185010251651,
+    "binarity": 0.32887929430155954
+  },
+  {
+    "iteration": 83,
+    "beta": 256.0,
+    "fitness": 0.023744515619500726,
+    "binarity": 0.3378369995409486
+  },
+  {
+    "iteration": 84,
+    "beta": 256.0,
+    "fitness": 0.03734508023524907,
+    "binarity": 0.33070309301373435
+  },
+  {
+    "iteration": 85,
+    "beta": 512.0,
+    "fitness": 0.004417143213026329,
+    "binarity": 0.57190357439734
+  },
+  {
+    "iteration": 86,
+    "beta": 512.0,
+    "fitness": 0.01066403495709905,
+    "binarity": 0.7494572027642337
+  },
+  {
+    "iteration": 87,
+    "beta": 512.0,
+    "fitness": 2.165697075718542e-05,
+    "binarity": 0.787682534956142
+  },
+  {
+    "iteration": 88,
+    "beta": 512.0,
+    "fitness": 5.582825594467268e-05,
+    "binarity": 0.7599657572486693
+  },
+  {
+    "iteration": 89,
+    "beta": 512.0,
+    "fitness": 7.768309866984111e-06,
+    "binarity": 0.7497921862011637
+  },
+  {
+    "iteration": 90,
+    "beta": 512.0,
+    "fitness": 0.0002135409179437293,
+    "binarity": 0.7484150320715623
+  },
+  {
+    "iteration": 91,
+    "beta": 512.0,
+    "fitness": 0.022934469655187095,
+    "binarity": 0.7484522524534436
+  },
+  {
+    "iteration": 92,
+    "beta": 512.0,
+    "fitness": 0.03182554784082533,
+    "binarity": 0.7483778116896813
+  },
+  {
+    "iteration": 93,
+    "beta": 512.0,
+    "fitness": 0.05561480963169226,
+    "binarity": 0.748799642684334
+  },
+  {
+    "iteration": 94,
+    "beta": 512.0,
+    "fitness": 0.03602204707205431,
+    "binarity": 0.7491470329152243
+  },
+  {
+    "iteration": 95,
+    "beta": 512.0,
+    "fitness": 0.05733955639480918,
+    "binarity": 0.7490725921514622
+  },
+  {
+    "iteration": 96,
+    "beta": 512.0,
+    "fitness": 0.06469291279443581,
+    "binarity": 0.7491470329152243
+  },
+  {
+    "iteration": 97,
+    "beta": 1024.0,
+    "fitness": 0.00040633692628298747,
+    "binarity": 0.8744432451210283
+  },
+  {
+    "iteration": 98,
+    "beta": 1024.0,
+    "fitness": 0.0021405795051135084,
+    "binarity": 0.8916390615501049
+  },
+  {
+    "iteration": 99,
+    "beta": 1024.0,
+    "fitness": 0.0048475507534182765,
+    "binarity": 0.9072468083522537
+  },
+  {
+    "iteration": 100,
+    "beta": 1024.0,
+    "fitness": 0.005145762742843553,
+    "binarity": 0.9091450478281906
+  },
+  {
+    "iteration": 101,
+    "beta": 1024.0,
+    "fitness": 0.037791979940995785,
+    "binarity": 0.9091326410342304
+  },
+  {
+    "iteration": 102,
+    "beta": 1024.0,
+    "fitness": 0.01682158113090207,
+    "binarity": 0.9117752881477897
+  },
+  {
+    "iteration": 103,
+    "beta": 1024.0,
+    "fitness": 0.03451070776762691,
+    "binarity": 0.9100383369933376
+  },
+  {
+    "iteration": 104,
+    "beta": 1024.0,
+    "fitness": 0.015122694279034761,
+    "binarity": 0.9100383369933376
+  },
+  {
+    "iteration": 105,
+    "beta": 1024.0,
+    "fitness": 0.02726424691648699,
+    "binarity": 0.9092939293557152
+  },
+  {
+    "iteration": 106,
+    "beta": 1024.0,
+    "fitness": 0.04037791097213381,
+    "binarity": 0.9090582002704681
+  },
+  {
+    "iteration": 107,
+    "beta": 1024.0,
+    "fitness": 0.04276361559600778,
+    "binarity": 0.9091326410342303
+  },
+  {
+    "iteration": 108,
+    "beta": 1024.0,
+    "fitness": 0.044476599056212866,
+    "binarity": 0.9091946750040323
+  },
+  {
+    "iteration": 109,
+    "beta": 2048.0,
+    "fitness": 0.01110411885181857,
+    "binarity": 0.9549881515117677
+  },
+  {
+    "iteration": 110,
+    "beta": 2048.0,
+    "fitness": 0.008668025125607721,
+    "binarity": 0.9640078907209588
+  },
+  {
+    "iteration": 111,
+    "beta": 2048.0,
+    "fitness": 0.002803085678998282,
+    "binarity": 0.9596406992469076
+  },
+  {
+    "iteration": 112,
+    "beta": 2048.0,
+    "fitness": 0.009330729982575083,
+    "binarity": 0.9569980521333482
+  },
+  {
+    "iteration": 113,
+    "beta": 2048.0,
+    "fitness": 0.13764769099417073,
+    "binarity": 0.9563032716715674
+  },
+  {
+    "iteration": 114,
+    "beta": 2048.0,
+    "fitness": 0.002739537813143813,
+    "binarity": 0.9732757658093572
+  },
+  {
+    "iteration": 115,
+    "beta": 2048.0,
+    "fitness": 0.001021716925782182,
+    "binarity": 0.9675190134117443
+  },
+  {
+    "iteration": 116,
+    "beta": 2048.0,
+    "fitness": 1.073747338882991e-08,
+    "binarity": 0.9619731765114576
+  },
+  {
+    "iteration": 117,
+    "beta": 2048.0,
+    "fitness": 0.0003658282356430671,
+    "binarity": 0.9582635451173063
+  },
+  {
+    "iteration": 118,
+    "beta": 2048.0,
+    "fitness": 0.007801592374449773,
+    "binarity": 0.9560551357923599
+  },
+  {
+    "iteration": 119,
+    "beta": 2048.0,
+    "fitness": 0.1905553686371387,
+    "binarity": 0.9565141871688938
+  },
+  {
+    "iteration": 120,
+    "beta": 2048.0,
+    "fitness": 0.05763831191174827,
+    "binarity": 0.9566754754903786
+  }
+]
